@@ -72,32 +72,6 @@
                 </div>
             </li>
 
-            <li class="nav-item">
-                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseUtilities"
-                    aria-expanded="true" aria-controls="collapseUtilities">
-                    <i class="fas fa-fw fa-wrench"></i>
-                    <span>Laporan</span>
-                </a>
-                <div id="collapseUtilities" class="collapse" aria-labelledby="headingUtilities"
-                    data-parent="#accordionSidebar">
-                    <div class="bg-white py-2 collapse-inner rounded">
-                        <h6 class="collapse-header">Custom Utilities:</h6>
-                        <a class="collapse-item" href="utilities-color.html">Colors</a>
-                        <a class="collapse-item" href="utilities-border.html">Borders</a>
-                        <a class="collapse-item" href="utilities-animation.html">Animations</a>
-                        <a class="collapse-item" href="utilities-other.html">Other</a>
-                    </div>
-                </div>
-            </li>
-
-            <!-- Nav Item - Utilities Collapse Menu -->
-            
-
-            
-
-            <!-- Nav Item - Charts -->
-
-
             <!-- Divider -->
             <hr class="sidebar-divider d-none d-md-block">
 
@@ -122,9 +96,6 @@
                     <button id="sidebarToggleTop" class="btn btn-link d-md-none rounded-circle mr-3">
                         <i class="fa fa-bars"></i>
                     </button>
-
-                    <!-- Topbar Search -->
-        
 
                     <!-- Topbar Navbar -->
                     <ul class="navbar-nav ml-auto">
@@ -153,23 +124,13 @@
                             </div>
                         </li>
 
-                        <!-- Nav Item - Alerts -->
-                        
-                            <!-- Dropdown - Alerts -->
-                            
-
-                        <!-- Nav Item - Messages -->
-                        
-                            <!-- Dropdown - Messages -->
-
-
                         <div class="topbar-divider d-none d-sm-block"></div>
 
                         <!-- Nav Item - User Information -->
                         <li class="nav-item dropdown no-arrow">
                             <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button"
                                 data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                                <span class="mr-2 d-none d-lg-inline text-gray-600 small">Yuka - Admin</span>
+                                <span class="mr-2 d-none d-lg-inline text-gray-600 small">YUSUF - Admin</span>
                                 <img class="img-profile rounded-circle"
                                     src="img/undraw_profile.svg">
                             </a>
@@ -192,28 +153,36 @@
                 <!-- Begin Page Content -->
                 <div class="container-fluid">
 
-                <h1 class="h3 mb-2 text-gray-800">Form Tambah Data Jurusan</h1>
+                    <!-- Page Heading -->
+                    <h1 class="h3 mb-4 text-gray-800">Form Tambah Data Jurusan</h1>
 
-<form method="POST" action="tjurusan.php">
-  <div class="form-group row">
-    <label for="inputEmail3" class="col-sm-2 col-form-label">ID Jurusan</label>
-    <div class="col-sm-10">
-      <input type="text" class="form-control" id="inputEmail3" name="id_jurusan">
-    </div>
-  </div>
-  <div class="form-group row">
-    <label for="inputPassword3" class="col-sm-2 col-form-label">Nama Jurusan</label>
-    <div class="col-sm-10">
-      <input type="text" class="form-control" id="inputPassword3" name="nama_jurusan">
-    </div>
-  </div>
-  <div class="form-group row">
-    <div class="col-sm-10">
-        <button type="submit" class="btn btn-primary">Tambah Data</button>
-</div>
-</div>
-</form>
+                    <!-- Form Container -->
+                    <div class="card shadow mb-4">
+                        <div class="card-body">
+                            <form method="POST" action="tjurusan.php">
+                                <div class="form-group row">
+                                    <label for="id_jurusan" class="col-sm-2 col-form-label">ID Jurusan</label>
+                                    <div class="col-sm-10">
+                                        <input type="text" class="form-control" id="id_jurusan" name="id_jurusan" required>
+                                    </div>
+                                </div>
 
+                                <div class="form-group row">
+                                    <label for="nama_jurusan" class="col-sm-2 col-form-label">Nama Jurusan</label>
+                                    <div class="col-sm-10">
+                                        <input type="text" class="form-control" id="nama_jurusan" name="nama_jurusan" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-group row">
+                                    <div class="col-sm-10 offset-sm-2">
+                                        <button type="submit" class="btn btn-primary">Tambah Data</button>
+                                        <a href="jurusan.php" class="btn btn-secondary">Kembali</a>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
 
                 </div>
                 <!-- /.container-fluid -->

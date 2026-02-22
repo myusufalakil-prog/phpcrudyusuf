@@ -72,32 +72,6 @@
                 </div>
             </li>
 
-            <li class="nav-item">
-                <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseUtilities"
-                    aria-expanded="true" aria-controls="collapseUtilities">
-                    <i class="fas fa-fw fa-wrench"></i>
-                    <span>Laporan</span>
-                </a>
-                <div id="collapseUtilities" class="collapse" aria-labelledby="headingUtilities"
-                    data-parent="#accordionSidebar">
-                    <div class="bg-white py-2 collapse-inner rounded">
-                        <h6 class="collapse-header">Custom Utilities:</h6>
-                        <a class="collapse-item" href="utilities-color.html">Colors</a>
-                        <a class="collapse-item" href="utilities-border.html">Borders</a>
-                        <a class="collapse-item" href="utilities-animation.html">Animations</a>
-                        <a class="collapse-item" href="utilities-other.html">Other</a>
-                    </div>
-                </div>
-            </li>
-
-            <!-- Nav Item - Utilities Collapse Menu -->
-            
-
-            
-
-            <!-- Nav Item - Charts -->
-
-
             <!-- Divider -->
             <hr class="sidebar-divider d-none d-md-block">
 
@@ -122,9 +96,6 @@
                     <button id="sidebarToggleTop" class="btn btn-link d-md-none rounded-circle mr-3">
                         <i class="fa fa-bars"></i>
                     </button>
-
-                    <!-- Topbar Search -->
-        
 
                     <!-- Topbar Navbar -->
                     <ul class="navbar-nav ml-auto">
@@ -152,16 +123,6 @@
                                 </form>
                             </div>
                         </li>
-
-                        <!-- Nav Item - Alerts -->
-                        
-                            <!-- Dropdown - Alerts -->
-                            
-
-                        <!-- Nav Item - Messages -->
-                        
-                            <!-- Dropdown - Messages -->
-
 
                         <div class="topbar-divider d-none d-sm-block"></div>
 
@@ -192,76 +153,95 @@
                 <!-- Begin Page Content -->
                 <div class="container-fluid">
 
-                <h1 class="h3 mb-2 text-gray-800">Form Tambah Data Siswa</h1>
+                    <!-- Page Heading -->
+                    <h1 class="h3 mb-4 text-gray-800">Form Tambah Data Siswa</h1>
 
-<form method="POST" action="tsiswa.php">
-  <!-- <div class="form-group row">
-    <label for="inputEmail3" class="col-sm-2 col-form-label">ID Kelas</label>
-    <div class="col-sm-10">
-      <input type="text" class="form-control" id="id" name="id">
-    </div>
-  </div> -->
-  <div class="form-group row">
-    <label for="inputPassword3" class="col-sm-2 col-form-label">NIS</label>
-    <div class="col-sm-10">
-      <input type="text" class="form-control" id="nis" name="nis">
-    </div>
-  </div>
-  <div class="form-group row">
-    <label for="inputPassword3" class="col-sm-2 col-form-label">Nama Siswa</label>
-    <div class="col-sm-10">
-      <input type="text" class="form-control" id="nama" name="nama">
-    </div>
-  </div>
-  <div class="form-group row">
-    <label for="inputPassword3" class="col-sm-2 col-form-label">Jenis Kelamin</label>
-    <div class="col-sm-10">
-      <input type="radio" class="form-control" id="jk" name="jk" value="L"> Laki-Laki
-      <input type="radio" class="form-control" id="jk" name="jk" value="P"> Perempuan
-    </div>
-  </div>
-  <div class="form-group row">
-    <label for="inputPassword3" class="col-sm-2 col-form-label">Tanggal Lahir</label>
-    <div class="col-sm-10">
-      <input type="date" class="form-control" id="tgl_lahir" name="tgl_lahir">
-    </div>
-  </div>
-  <div class="form-group row">
-    <label for="inputPassword3" class="col-sm-2 col-form-label">Kelas</label>
-    <div class="col-sm-10">
-        <select class="form-control form-control-lg" id="kelas" name="kelas">
-        <option>--Pilih Kelas--</option>
-            <option value="X">X</option>
-            <option value="XI">XI</option>
-            <option value="XII">XII</option>
-        </select>
-</div>
-  </div>
-<div class="form-group row">
-    <label for="inputPassword3" class="col-sm-2 col-form-label">Jurusan</label>
-    <div class="col-sm-10">
-        <select class="form-control form-control-lg" id="jurusan" name="jurusan">
-        <option>--Pilih Jurusan--</option>
-            <option value="PPLG">Pengembangan Perangkat Lunak Dan Gim</option>
-            <option value="Pengelasan">Pengelasan</option>
-            <option value="Otomotif">Otomotif</option>
-           
-        </select>
-</div>
-  </div>
-  <div class="form-group row">
-    <label for="inputPassword3" class="col-sm-2 col-form-label">Keterangan</label>
-    <div class="col-sm-10">
-      <input type="text" class="form-control" id="keterangan" name="keterangan">
-    </div>
-  </div>
-  <div class="form-group row">
-    <div class="col-sm-10">
-  <button type="submit" class="btn btn-primary">Tambah Data</button>
-</div>
-</div>
-</form>
+                    <!-- Form Container -->
+                    <div class="card shadow mb-4">
+                        <div class="card-body">
+                            <?php include __DIR__ . '/koneksi.php'; ?>
+                            <form method="POST" action="tsiswa.php">
+                                <div class="form-group row">
+                                    <label for="nis" class="col-sm-2 col-form-label">NIS</label>
+                                    <div class="col-sm-10">
+                                        <input type="text" class="form-control" id="nis" name="nis" required>
+                                    </div>
+                                </div>
 
+                                <div class="form-group row">
+                                    <label for="nama" class="col-sm-2 col-form-label">Nama Siswa</label>
+                                    <div class="col-sm-10">
+                                        <input type="text" class="form-control" id="nama" name="nama" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-group row">
+                                    <label for="jk" class="col-sm-2 col-form-label">Jenis Kelamin</label>
+                                    <div class="col-sm-10">
+                                        <div class="form-check form-check-inline">
+                                            <input type="radio" class="form-check-input" id="jk_l" name="jk" value="L">
+                                            <label class="form-check-label" for="jk_l">Laki-Laki</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input type="radio" class="form-check-input" id="jk_p" name="jk" value="P">
+                                            <label class="form-check-label" for="jk_p">Perempuan</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-group row">
+                                    <label for="tgl_lahir" class="col-sm-2 col-form-label">Tanggal Lahir</label>
+                                    <div class="col-sm-10">
+                                        <input type="date" class="form-control" id="tgl_lahir" name="tgl_lahir">
+                                    </div>
+                                </div>
+
+                                <div class="form-group row">
+                                    <label for="kelas" class="col-sm-2 col-form-label">Kelas</label>
+                                    <div class="col-sm-10">
+                                        <select class="form-control" id="kelas" name="kelas" required>
+                                            <option value="">--Pilih Kelas--</option>
+                                            <?php
+                                            $qk = mysqli_query($koneksi, "SELECT id_kelas, nama_kelas FROM kelas ORDER BY nama_kelas");
+                                            while ($rk = mysqli_fetch_array($qk)) {
+                                                echo '<option value="' . $rk['id_kelas'] . '">' . htmlspecialchars($rk['nama_kelas']) . '</option>';
+                                            }
+                                            ?>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="form-group row">
+                                    <label for="jurusan" class="col-sm-2 col-form-label">Jurusan</label>
+                                    <div class="col-sm-10">
+                                        <select class="form-control" id="jurusan" name="jurusan" required>
+                                            <option value="">--Pilih Jurusan--</option>
+                                            <?php
+                                            $qj = mysqli_query($koneksi, "SELECT id_jurusan, nama_jurusan FROM jurusan ORDER BY nama_jurusan");
+                                            while ($rj = mysqli_fetch_array($qj)) {
+                                                echo '<option value="' . $rj['id_jurusan'] . '">' . htmlspecialchars($rj['nama_jurusan']) . '</option>';
+                                            }
+                                            ?>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="form-group row">
+                                    <label for="keterangan" class="col-sm-2 col-form-label">Keterangan</label>
+                                    <div class="col-sm-10">
+                                        <input type="text" class="form-control" id="keterangan" name="keterangan">
+                                    </div>
+                                </div>
+
+                                <div class="form-group row">
+                                    <div class="col-sm-10 offset-sm-2">
+                                        <button type="submit" class="btn btn-primary">Tambah Data</button>
+                                        <a href="siswa.php" class="btn btn-secondary">Kembali</a>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
 
                 </div>
                 <!-- /.container-fluid -->

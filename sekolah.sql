@@ -37,9 +37,11 @@ CREATE TABLE `jurusan` (
 --
 
 INSERT INTO `jurusan` (`id_jurusan`, `nama_jurusan`) VALUES
-(1, 'Pengembangan Perangkat Lunak Dan Gim'),
-(2, 'Pengelasan'),
-(3, 'bcf');
+(1, 'Animasi'),
+(2, 'PPLG'),
+(3, 'BCF'),
+(4, 'TPFL'),
+(5, 'TO');
 
 -- --------------------------------------------------------
 
